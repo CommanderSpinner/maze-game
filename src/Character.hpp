@@ -23,8 +23,6 @@ public:
     
     {
         setPosition(pos);
-
-        setAnimation(idle);
     }
 
     sf::Vector2f getPreviousPosition() {
